@@ -11,3 +11,4 @@ import "./Executor.sol";
 import "./Params.sol";
 import "./Prototype.sol";
 import "./Extension.sol";
+import "./Measure.sol";
